@@ -1,0 +1,1 @@
+export const hasInitializedName = state => !!state.auth.name;
